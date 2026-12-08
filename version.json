@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.24",
+    "version":  "2.0.0",
     "manifest_version":  1,
-    "manifest_path":  "manifests/1.0.24/update_list.txt",
-    "remove_manifest_path":  "manifests/1.0.24/remove_list.txt",
+    "manifest_path":  "manifests/2.0.0/update_list.txt",
+    "remove_manifest_path":  "manifests/2.0.0/remove_list.txt",
     "changelog_path":  "changelog.md",
-    "published_at":  "2026-11-18T12:51:52Z"
+    "published_at":  "2026-12-08T21:32:53Z"
 }
