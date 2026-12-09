@@ -1,0 +1,2 @@
+# Paths to remove
+mods/festive_delight-2.0.0-neoforge-1.21.1.jar

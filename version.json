@@ -1,12 +1,12 @@
 {
-    "version":  "2.0.1",
+    "version":  "2.0.2",
     "manifest_version":  1,
-    "manifest_path":  "manifests/2.0.1/update_list.txt",
-    "remove_manifest_path":  "manifests/2.0.1/remove_list.txt",
+    "manifest_path":  "manifests/2.0.2/update_list.txt",
+    "remove_manifest_path":  "manifests/2.0.2/remove_list.txt",
     "changelog_path":  "changelog.md",
-    "published_at":  "2026-12-08T22:21:11Z",
+    "published_at":  "2026-12-09T17:33:32Z",
     "full_snapshot":  false,
     "asset_urls":  {
-                       "resourcepacks/SRNK.zip":  "https://github.com/deltysh/srnk_minecraft/releases/download/2.0.1/SRNK.zip"
+
                    }
 }
