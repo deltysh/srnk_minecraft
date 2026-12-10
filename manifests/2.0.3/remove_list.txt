@@ -1,0 +1,3 @@
+# Paths to remove
+mods/otyacraftenginerenewed-neoforge-3.7.2-1.21.1-beta1.jar
+mods/iam-music-player-renewed-neoforge-3.24.4-1.21.1-alpha1.jar

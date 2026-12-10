@@ -1,10 +1,10 @@
 {
-    "version":  "2.0.2",
+    "version":  "2.0.3",
     "manifest_version":  1,
-    "manifest_path":  "manifests/2.0.2/update_list.txt",
-    "remove_manifest_path":  "manifests/2.0.2/remove_list.txt",
+    "manifest_path":  "manifests/2.0.3/update_list.txt",
+    "remove_manifest_path":  "manifests/2.0.3/remove_list.txt",
     "changelog_path":  "changelog.md",
-    "published_at":  "2026-12-09T17:33:32Z",
+    "published_at":  "2026-12-10T15:42:05Z",
     "full_snapshot":  false,
     "asset_urls":  {
 
