@@ -1,0 +1,4 @@
+# Paths to add/update
+mods/sodium-neoforge-0.8.15+mc1.21.1.jar
+mods/veil-neoforge-1.21.1-4.6.1.jar
+mods/fnafmw-alpha-1.0.0-snapshot-2.jar
